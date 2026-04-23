@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+app.db
+.env
+
+frontend/build/
+frontend/.dart_tool/
+frontend/.flutter-plugins
+frontend/.flutter-plugins-dependencies
